@@ -1,23 +1,25 @@
-import logo from './logo.svg';
-import './App.css';
+import { Link, NavLink, Route, Routes } from 'react-router-dom';
+// import './App.css';
+import AlbumFeature from './features/Album';
+import TodoFeature from './features/Todo';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      Home Page
+      {/* <p><Link to={'/todos'}>Todos</Link></p>
+      <p><Link to={'/albums'}>Album</Link></p> */}
+      <p>
+        <NavLink to={'/todos'}>Todos</NavLink>
+      </p>
+      <p>
+        <NavLink to={'/albums'}>Album</NavLink>
+      </p>
+      <Routes>
+        <Route path="/todos" Component={TodoFeature} />
+        <Route path="/albums" Component={AlbumFeature} />
+      </Routes>
+      Footer
     </div>
   );
 }

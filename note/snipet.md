@@ -1,0 +1,2 @@
+1. VSCode built-in (nhanh nhất, không cần cài gì)
+Shift + Alt + O → "Organize Imports". Với file JS thuần (không phải TS) đôi khi không hoạt động đầy đủ vì CRA không có jsconfig.json. Nếu muốn dùng được, tạo file jsconfig.json ở root:
